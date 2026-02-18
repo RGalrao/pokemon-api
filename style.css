@@ -1,0 +1,31 @@
+body{
+  margin: auto;
+  text-align: center;
+}
+
+#pokemonLogo{
+  width: 500px;
+  margin-top: 50px;
+}
+
+#pokemonName{
+  margin: 25px;
+  padding: 10px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+#searchButton{
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#pokemonSprite{
+  margin: auto;
+  margin-top: 20px;
+  width: 150px;
+  display: none;
+}
